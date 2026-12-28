@@ -1,0 +1,24 @@
+# Максим Косарев (Max Kosarev)
+
+> Режиссёр-постановщик и видеограф (Director of Photography & Commercial Filmmaker). Рекламные и имиджевые ролики, fashion-фильмы, клипы, закрытые мероприятия, документальные брендовые истории, контент-системы Reels/Shorts, монтаж и цветокоррекция в DaVinci Resolve Studio. География: Бишкек · Москва · Алматы · Worldwide.
+
+## Основные страницы
+
+- [Главная (RU)](https://maxkosarev.com/): русскоязычная версия сайта — шоурил, избранные работы, архив мероприятий, ответы на вопросы и контакты.
+- [English Version (EN)](https://maxkosarev.com/en/): англоязычная версия сайта для международных заказчиков.
+- [Showreel 2025 / 2026](https://maxkosarev.com/#showreel): интерактивный шоурил (01:14, 2.39:1, 24 FPS).
+- [Избранные работы](https://maxkosarev.com/#works): витрина форматов (демо-карточки до подключения финальных видеомастеров).
+- [Частые вопросы (FAQ)](https://maxkosarev.com/#faq): стоимость по брифу, география, работа с зарубежными клиентами, техника, постпродакшн, сроки, исходники и бронирование.
+- [Контакты](https://maxkosarev.com/#contact): Telegram [@maxkosarev](https://t.me/maxkosarev) (текущий контакт), email `hi@maxkosarev.com`, Instagram [maks.kosarev](https://instagram.com/maks.kosarev).
+
+## Полная документация для AI-поиска
+
+- [llms-full.txt](https://maxkosarev.com/llms-full.txt): подробное фактическое досье (направления, оборудование, условия работы, полный FAQ, структура витрины и контакты).
+
+## Ключевые факты
+
+- Имя / монограмма: Максим Косарев (Max Kosarev), MK
+- Языки работы: русский и английский (RU / EN)
+- Основная география: Бишкек (Кыргызстан), Москва (Россия), Алматы (Казахстан), выездные и международные съёмки по всему миру
+- Камеры и постпродакшн: Sony FX3, Blackmagic Pocket Cinema Camera 6K, DaVinci Resolve Studio
+- Контакты: Telegram `@maxkosarev`, email `hi@maxkosarev.com`, Instagram `https://instagram.com/maks.kosarev`
