@@ -2114,8 +2114,8 @@
 
       <footer class="footer-bar">
         <div class="footer-socials">
-          <a id="link-vimeo" href="https://vimeo.com" target="_blank" rel="noopener noreferrer">Vimeo ↗</a>
-          <a id="link-instagram" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a id="link-vimeo" href="https://vimeo.com" target="_blank" rel="noopener noreferrer" hidden>Vimeo ↗</a>
+          <a id="link-instagram" href="https://instagram.com/maks.kosarev" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         </div>
         <span id="footer-city">Москва · Алматы · Worldwide</span>
         <span class="mono">© 2026 Максим Косарев</span>
@@ -2132,7 +2132,7 @@
   </div>
 
   <!-- SHARED DATA, CINEMA ARCHIVE LAYER & VENDOR SCRIPTS -->
-  <script src="./shared/v2-data.js?v=3"></script>
+  <script src="./shared/v2-data.js?v=4"></script>
   <script src="./shared/v2-archive-cinema.js"></script>
   <script src="./vendor/gsap.min.js"></script>
   <script src="./vendor/ScrollTrigger.min.js"></script>
@@ -2187,7 +2187,14 @@
         emailBtn.dataset.email = data.contacts.email;
         emailTextEl.textContent = data.contacts.email;
       }
-      if (vimeoEl && data.contacts) vimeoEl.href = data.contacts.vimeoUrl;
+      if (vimeoEl && data.contacts) {
+        if (data.contacts.vimeoUrl) {
+          vimeoEl.href = data.contacts.vimeoUrl;
+          vimeoEl.hidden = false;
+        } else {
+          vimeoEl.hidden = true;
+        }
+      }
       if (igEl && data.contacts) igEl.href = data.contacts.instagramUrl;
       if (cityEl && data.contacts) cityEl.textContent = data.contacts.city;
 

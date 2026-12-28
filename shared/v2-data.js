@@ -199,8 +199,8 @@ window.V2_PORTFOLIO = {
     telegramHandle: "@maxkosarev",
     telegramUrl: "https://t.me/maxkosarev",
     email: "hi@maxkosarev.com",
-    instagramUrl: "https://instagram.com",
-    vimeoUrl: "https://vimeo.com",
+    instagramUrl: "https://instagram.com/maks.kosarev",
+    vimeoUrl: "",
     city: "Бишкек · Москва · Worldwide"
   }
 };
