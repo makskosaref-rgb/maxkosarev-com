@@ -14,12 +14,12 @@ window.V2_PORTFOLIO = {
     monogram: "MK",
     role: "Director of Photography & Commercial Filmmaker",
     roleEn: "Director of Photography · Commercial Filmmaker",
-    tagline: "Turning brands, private events, and live stories into cinema you cannot look away from.",
-    microBio: "Commercial production, brand films, and private event cinematography. Bishkek · Moscow · Almaty · Worldwide.",
+    tagline: "Crafting commercials, event films, and music videos that hold attention from the first frame — uniting live cinema cameras, sharp editorial pacing, and commercial AI video production in one seamless pipeline.",
+    microBio: "5 years in commercial production · 40+ completed projects. Based in Moscow, partnering with brands, agencies, and artists across Europe & the US.",
     craftLines: [
-      "Commercial films, fashion campaigns, and music videos — from visual treatment to final master",
-      "Atmospheric event films and editorial documentary coverage for private gatherings",
-      "In-house cinema package (Sony FX3, Blackmagic Pocket Cinema Camera 6K) and color grading in DaVinci Resolve Studio"
+      "Commercials, events, music videos, and international campaigns for Europe & the US",
+      "Camera gear: Sony FX3, Blackmagic Pocket Cinema Camera 6K, DJI stabilization & aerial",
+      "Post-production & skills: editing, DaVinci Resolve Studio color grading, and commercial AI video production"
     ],
     portraits: {
       monolith: "../assets/hero-max-kosarev.jpg"
@@ -196,11 +196,11 @@ window.V2_PORTFOLIO = {
   },
 
   contacts: {
-    telegramHandle: "@maxkosarev",
-    telegramUrl: "https://t.me/maxkosarev",
+    telegramHandle: "@makskosarev",
+    telegramUrl: "https://t.me/makskosarev",
     email: "hi@maxkosarev.com",
     instagramUrl: "https://instagram.com/maks.kosarev",
     vimeoUrl: "",
-    city: "Bishkek · Moscow · Almaty · Worldwide"
+    city: "Moscow · Europe · US"
   }
 };

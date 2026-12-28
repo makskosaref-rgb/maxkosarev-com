@@ -14,12 +14,12 @@ window.V2_PORTFOLIO = {
     monogram: "MK",
     role: "Режиссёр-постановщик & Видеограф",
     roleEn: "Director of Photography · Filmmaker",
-    tagline: "Превращаю бренды, события и живых людей в кино, от которого невозможно отвести взгляд.",
-    microBio: "Коммерческий продакшн, авторское видео и съёмка мероприятий. Бишкек · Москва · выездные съёмки по миру.",
+    tagline: "Делаю видео для брендов, ивентов и артистов, которое держит зрителя с первых секунд — соединяю живую кинокамеру, ритм монтажа и AI-видеопродакшн в одном пайплайне.",
+    microBio: "5 лет в коммерческом продакшне · 40+ реализованных проектов. База — Москва; работаю с брендами, агентствами и международными клиентами из Европы и США.",
     craftLines: [
-      "Коммерческие фильмы, fashion-кампании и клипы под ключ",
-      "Атмосферные фильмы и репортажная эстетика закрытых мероприятий",
-      "Собственный кинокомплект (Sony FX3 / Blackmagic 6K) и цветокоррекция в DaVinci Resolve"
+      "Реклама, ивенты, музыкальные клипы и проекты для брендов из Европы и США",
+      "Техника: Sony FX3, Blackmagic Pocket Cinema Camera 6K, стабилизация и аэросъёмка DJI",
+      "Постпродакшн и навыки: монтаж, цветокоррекция в DaVinci Resolve Studio и коммерческий AI-видеопродакшн"
     ],
     portraits: {
       monolith: "assets/hero-max-kosarev.jpg"
@@ -196,11 +196,11 @@ window.V2_PORTFOLIO = {
   },
 
   contacts: {
-    telegramHandle: "@maxkosarev",
-    telegramUrl: "https://t.me/maxkosarev",
+    telegramHandle: "@makskosarev",
+    telegramUrl: "https://t.me/makskosarev",
     email: "hi@maxkosarev.com",
     instagramUrl: "https://instagram.com/maks.kosarev",
     vimeoUrl: "",
-    city: "Бишкек · Москва · Worldwide"
+    city: "Москва · Европа · США"
   }
 };
