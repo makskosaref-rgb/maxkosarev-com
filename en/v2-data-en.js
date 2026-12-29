@@ -195,6 +195,27 @@ window.V2_PORTFOLIO = {
     ]
   },
 
+  formats: [
+    {
+      id: "pilot-72h",
+      title: "72-Hour Launch Teaser / Paid Agency Pilot",
+      priceUsd: "$750 (agencies, 15–20s) / $1,500 (SaaS & brands, 30–40s + 2 hooks)",
+      turnaround: "3–5 days"
+    },
+    {
+      id: "hero-film",
+      title: "Hero Product Film (remote) / Turnkey Production",
+      priceUsd: "$2,500–$4,500",
+      turnaround: "7–14 days"
+    },
+    {
+      id: "retainer-engine",
+      title: "Monthly Video & AI-Hybrid Post Engine (retainer)",
+      priceUsd: "$2,000–$3,500/mo",
+      turnaround: "30-day cycle"
+    }
+  ],
+
   contacts: {
     telegramHandle: "@makskosarev",
     telegramUrl: "https://t.me/makskosarev",
