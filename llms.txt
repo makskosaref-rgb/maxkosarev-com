@@ -8,7 +8,7 @@
 - [English Version (EN)](https://maxkosarev.com/en/): англоязычная версия для заказчиков из Европы и США.
 - [Showreel 2025 / 2026](https://maxkosarev.com/#showreel): интерактивный шоурил (01:14, 2.39:1, 24 FPS).
 - [Избранные работы](https://maxkosarev.com/#works): витрина форматов (демо-карточки до подключения финальных видеомастеров).
-- [Частые вопросы и ориентиры цен (FAQ)](https://maxkosarev.com/#faq): монтаж/пост от 25 000 ₽ ($350), проекты под ключ и ретейнеры от 100 000–150 000 ₽ ($2,000–$5,000).
+- [Частые вопросы и ориентиры цен (FAQ)](https://maxkosarev.com/#faq): пилот 72 часа — 65 000–120 000 ₽ ($750 агентства / $1,500 SaaS); главный фильм / съёмка МСК под ключ — 140 000–250 000 ₽ ($2,500–$4,500, отдельная смена от 65 000 ₽); ретейнер — 160 000–280 000 ₽ / мес ($2,000–$3,500/mo).
 - [Контакты](https://maxkosarev.com/#contact): Telegram [@makskosarev](https://t.me/makskosarev), email `hi@maxkosarev.com`, Instagram [maks.kosarev](https://instagram.com/maks.kosarev).
 
 ## Полная документация для AI-поиска
@@ -23,5 +23,5 @@
 - География: Москва (база), выезды и удалённый продакшн для клиентов из Европы и США
 - Техника (оборудование): Sony FX3, Blackmagic Pocket Cinema Camera 6K, DJI (стабилизация и аэросъёмка)
 - Постпродакшн и навыки: монтаж и цветокоррекция в DaVinci Resolve Studio, коммерческий AI-видеопродакшн и гибридные VFX-сцены
-- Ориентиры цен: RU — монтаж/пост от 25 000 ₽, ролики под ключ/ивенты/клипы/ретейнеры от 100 000–150 000 ₽; EU/US — от $350 (edit/grade), от $2,000–$5,000 (turnkey/retainers)
+- Ориентиры цен (фиксированные пакеты, без почасовой оплаты): RU — быстрый тест-тизер / пилот (72 часа) 65 000–120 000 ₽, главный продуктовый фильм и съёмка в Москве под ключ (Sony FX3 / BMPCC 6K) 140 000–250 000 ₽ (отдельная смена от 65 000 ₽), постоянный видео-конвейер (ретейнер) 160 000–280 000 ₽ / мес; EN — 72h Launch Teaser / Paid Agency Pilot $750 (agencies, 15–20s) / $1,500 (SaaS & brands, 30–40s + 2 hooks), Hero Product Film / Turnkey $2,500–$4,500 (7–14 days), Monthly Video & AI-Hybrid Post Engine $2,000–$3,500/mo.
 - Контакты: Telegram `@makskosarev`, email `hi@maxkosarev.com`, Instagram `https://instagram.com/maks.kosarev`
