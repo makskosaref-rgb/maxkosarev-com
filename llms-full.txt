@@ -53,7 +53,7 @@
 
 > **Примечание о статусе витрины:** в текущей версии сайта карточки шоурила, проектов и архива используют демонстрационные превью-материалы (stills/заглушки) до подключения финальных видеомастеров.
 
-- **Showreel 2025 / 2026** (https://maxkosarev.com/#showreel): интерактивный блок 2.39:1, 24 FPS, хронометраж 01:14, постер `https://maxkosarev.com/assets/hero-showreel.jpg`.
+- **Showreel 2025 / 2026** (https://maxkosarev.com/#showreel): интерактивный блок 2.39:1, 24 FPS, хронометраж 01:14, постер `https://maxkosarev.com/assets/hero-showreel.webp`.
 - **Категории демо-витрины избранных работ** (https://maxkosarev.com/#works): Fashion Film, Commercial, Music Video, Brand Doc, Architecture.
 - **Архив на сайте:** разделы мероприятий (`events`), творческого видео (`creative`) и коммерческих направлений (`commercial`).
 
