@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0B0C0E">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <title>Max Kosarev — Director of Photography &amp; Commercial Filmmaker</title>
-  <meta name="description" content="Max Kosarev — Director of Photography and commercial filmmaker (5 years, 40+ projects). Brands, events, music videos, DaVinci Resolve grading, and commercial AI video production. Moscow, Europe & US.">
+  <meta name="description" content="Max Kosarev — Director of Photography &amp; commercial filmmaker (5 yrs, 40+ projects). Brands, events, music videos, DaVinci Resolve &amp; AI video. EU/US.">
   <link rel="canonical" href="https://maxkosarev.com/en/">
   <link rel="alternate" hreflang="ru" href="https://maxkosarev.com/">
   <link rel="alternate" hreflang="en" href="https://maxkosarev.com/en/">
@@ -19,6 +20,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://maxkosarev.com/en/">
   <meta property="og:image" content="https://maxkosarev.com/assets/hero-max-kosarev.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1282">
   <meta property="og:image:alt" content="Max Kosarev — Director of Photography and commercial filmmaker">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -72,6 +75,9 @@
           "Blackmagic Pocket Cinema Camera 6K",
           "DJI"
         ],
+        "homeLocation": [
+          { "@type": "Place", "name": "Moscow, Russia" }
+        ],
         "workLocation": [
           { "@type": "Place", "name": "Moscow" },
           { "@type": "Place", "name": "Europe" },
@@ -113,11 +119,11 @@
         "@id": "https://maxkosarev.com/en/#showreel",
         "name": "Max Kosarev — Showreel 2025 / 2026",
         "description": "Selected commercial, fashion, automotive, music video, documentary, and live event cinematography by Max Kosarev.",
-        "thumbnailUrl": "https://maxkosarev.com/assets/hero-showreel.jpg",
-        "uploadDate": "2026-01-01",
+        "thumbnailUrl": "https://maxkosarev.com/assets/hero-showreel.webp",
+        "uploadDate": "2026-12-28",
         "duration": "PT1M14S",
         "inLanguage": "en",
-        "embedUrl": "https://maxkosarev.com/en/#showreel",
+        "url": "https://maxkosarev.com/en/#showreel",
         "creator": {
           "@id": "https://maxkosarev.com/#person"
         }
@@ -125,6 +131,7 @@
       {
         "@type": "FAQPage",
         "@id": "https://maxkosarev.com/en/#faq",
+        "url": "https://maxkosarev.com/en/#faq",
         "inLanguage": "en",
         "mainEntity": [
           {
@@ -2250,7 +2257,7 @@
         <img
           class="hero-fallback-img"
           id="hero-fallback-img"
-          src="../assets/hero-max-kosarev.jpg"
+          src="../assets/hero-max-kosarev.webp"
           alt="Max Kosarev — Director of Photography and commercial filmmaker"
           fetchpriority="high"
           decoding="async"
@@ -2311,7 +2318,7 @@
             <img
               class="cinema-poster"
               id="sr-poster"
-              src="../assets/hero-showreel.jpg"
+              src="../assets/hero-showreel.webp"
               alt="Still frame from Max Kosarev's Showreel"
               loading="eager"
             >
@@ -2421,13 +2428,13 @@
       <div class="archive-portal">
         <div class="archive-peeks">
           <button type="button" class="archive-peek" data-v2-archive="events" data-cursor="DIVE IN" aria-label="Open private evening reception photos">
-            <img src="../assets/event-gala-atmosphere.jpg" alt="Private evening reception inside an architectural gallery" loading="lazy">
+            <img src="../assets/event-gala-atmosphere.webp" alt="Private evening reception inside an architectural gallery" loading="lazy">
           </button>
           <button type="button" class="archive-peek" data-v2-archive="events" data-cursor="DIVE IN" aria-label="Open live concert frames">
-            <img src="../assets/event-concert-stage.jpg" alt="Atmospheric live audiovisual concert frame" loading="lazy">
+            <img src="../assets/event-concert-stage.webp" alt="Atmospheric live audiovisual concert frame" loading="lazy">
           </button>
           <button type="button" class="archive-peek" data-v2-archive="events" data-cursor="DIVE IN" aria-label="Open fashion presentation backstage frames">
-            <img src="../assets/event-fashion-backstage.jpg" alt="Intimate backstage moment from a private fashion presentation" loading="lazy">
+            <img src="../assets/event-fashion-backstage.webp" alt="Intimate backstage moment from a private fashion presentation" loading="lazy">
           </button>
         </div>
 
@@ -2875,15 +2882,33 @@
       let lastChapterIdx = 0;
       let transientPeak = 0;
 
-      chapters.forEach((c, idx) => {
-        const im = new Image();
-        im.decoding = "async";
-        im.onload = () => {
-          loadedChapterImages[idx] = im;
-          renderShowreel(currentProgress);
-        };
-        im.src = c.image;
-      });
+      const preloadChapterImages = () => {
+        chapters.forEach((c, idx) => {
+          const im = new Image();
+          im.decoding = "async";
+          im.onload = () => {
+            loadedChapterImages[idx] = im;
+            renderShowreel(currentProgress);
+          };
+          im.src = c.image;
+        });
+      };
+
+      const showreelSection = document.getElementById("showreel");
+      if (window.IntersectionObserver && showreelSection) {
+        const srPreloadObserver = new IntersectionObserver(
+          (entries) => {
+            if (entries.some((entry) => entry.isIntersecting)) {
+              preloadChapterImages();
+              srPreloadObserver.disconnect();
+            }
+          },
+          { rootMargin: "400px" }
+        );
+        srPreloadObserver.observe(showreelSection);
+      } else {
+        preloadChapterImages();
+      }
 
       function drawCover(ctx, img, w, h, alpha, zoom, panX, panY) {
         if (!img || !img.naturalWidth) return;
@@ -3235,7 +3260,7 @@
         stageFrame.innerHTML = works
           .map((w, i) => `
             <div class="works-stage-layer ${i === 0 ? "is-active" : ""}" data-stage-index="${i}">
-              <img src="${w.image}" alt="${w.alt}" loading="eager">
+              <img src="${w.image}" alt="${w.alt}" loading="lazy">
             </div>
           `)
           .join("");
@@ -3439,182 +3464,220 @@
     })();
   </script>
 
-  <!-- THREE.JS WEBGL LIQUID LENS SHADER HERO (ISOLATED MODULE WITH GRACEFUL IMG FALLBACK) -->
-  <script type="module">
-    import * as THREE from "../vendor/three.module.js";
+  <!-- NATIVE WEBGL1 LIQUID LENS SHADER HERO (ZERO-DEPENDENCY WITH GRACEFUL IMG FALLBACK) -->
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const canvas = document.getElementById("hero-webgl");
+      const heroEl = document.getElementById("hero");
 
-    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const canvas = document.getElementById("hero-webgl");
-    const heroEl = document.getElementById("hero");
+      if (!canvas || !heroEl || reducedMotion) return;
 
-    if (canvas && heroEl && !reducedMotion) {
       try {
-        const renderer = new THREE.WebGLRenderer({
-          canvas,
-          antialias: false,
-          alpha: true,
-          powerPreference: "high-performance"
-        });
+        const gl =
+          canvas.getContext("webgl", { alpha: true, antialias: false, powerPreference: "high-performance" }) ||
+          canvas.getContext("experimental-webgl", { alpha: true, antialias: false, powerPreference: "high-performance" });
 
-        if (renderer.getContext()) {
-          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-          renderer.setSize(heroEl.clientWidth, heroEl.clientHeight, false);
+        if (!gl) return;
 
-          const scene = new THREE.Scene();
-          const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+        const vertexShaderSource = `
+          attribute vec2 aPos;
+          varying vec2 vUv;
+          void main() {
+            vUv = aPos * 0.5 + 0.5;
+            gl_Position = vec4(aPos, 0.0, 1.0);
+          }
+        `;
 
-          const uniforms = {
-            uTex: { value: null },
-            uResolution: { value: new THREE.Vector2(heroEl.clientWidth, heroEl.clientHeight) },
-            uImageRes: { value: new THREE.Vector2(16, 9) },
-            uMouse: { value: new THREE.Vector2(0.5, 0.5) },
-            uVelocity: { value: new THREE.Vector2(0, 0) },
-            uVelMag: { value: 0 },
-            uTime: { value: 0 }
-          };
+        const fragmentShaderSource = `
+          precision highp float;
 
-          const vertexShader = /* glsl */ `
-            varying vec2 vUv;
-            void main() {
-              vUv = uv;
-              gl_Position = vec4(position.xy, 0.0, 1.0);
+          uniform sampler2D uTex;
+          uniform vec2 uResolution;
+          uniform vec2 uImageRes;
+          uniform vec2 uMouse;
+          uniform vec2 uVelocity;
+          uniform float uVelMag;
+          uniform float uTime;
+
+          varying vec2 vUv;
+
+          vec2 coverUv(vec2 uv, vec2 res, vec2 imgRes) {
+            float screenAspect = res.x / max(res.y, 1.0);
+            float imgAspect = imgRes.x / max(imgRes.y, 1.0);
+            vec2 scale = vec2(1.0);
+            if (screenAspect > imgAspect) {
+              scale.y = imgAspect / screenAspect;
+            } else {
+              scale.x = screenAspect / imgAspect;
             }
-          `;
+            float anchorX = mix(0.65, 0.50, smoothstep(0.65, 1.35, screenAspect));
+            float anchorY = 0.76;
+            vec2 anchor = vec2(anchorX, anchorY);
+            return (uv - anchor) * scale + anchor;
+          }
 
-          const fragmentShader = /* glsl */ `
-            precision highp float;
+          float hash(vec2 p) {
+            return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
+          }
 
-            uniform sampler2D uTex;
-            uniform vec2 uResolution;
-            uniform vec2 uImageRes;
-            uniform vec2 uMouse;
-            uniform vec2 uVelocity;
-            uniform float uVelMag;
-            uniform float uTime;
+          void main() {
+            float aspect = uResolution.x / max(uResolution.y, 1.0);
+            vec2 uv = coverUv(vUv, uResolution, uImageRes);
 
-            varying vec2 vUv;
+            vec2 mouseDrift = (uMouse - 0.5) * vec2(0.011, 0.008);
+            float slowBreath = sin(uTime * 0.42) * 0.003;
+            uv = (uv - 0.5) * (0.985 + slowBreath) + 0.5 - mouseDrift;
 
-            vec2 coverUv(vec2 uv, vec2 res, vec2 imgRes) {
-              float screenAspect = res.x / max(res.y, 1.0);
-              float imgAspect = imgRes.x / max(imgRes.y, 1.0);
-              vec2 scale = vec2(1.0);
-              if (screenAspect > imgAspect) {
-                scale.y = imgAspect / screenAspect;
-              } else {
-                scale.x = screenAspect / imgAspect;
-              }
-              float anchorX = mix(0.65, 0.50, smoothstep(0.65, 1.35, screenAspect));
-              float anchorY = 0.76;
-              vec2 anchor = vec2(anchorX, anchorY);
-              return (uv - anchor) * scale + anchor;
-            }
+            vec2 diff = vUv - uMouse;
+            vec2 diffAspect = vec2(diff.x * aspect, diff.y);
+            float dist = length(diffAspect);
+            float lensField = exp(-dist * dist * 7.2);
 
-            float hash(vec2 p) {
-              return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
-            }
+            float activeEnergy = clamp(uVelMag * 2.6, 0.0, 1.0);
+            vec2 barrelPull = -diff * lensField * (0.010 + activeEnergy * 0.036);
+            vec2 liquidWake = -uVelocity * lensField * 0.42;
+            vec2 refractedUv = uv + barrelPull + liquidWake;
 
-            void main() {
-              float aspect = uResolution.x / max(uResolution.y, 1.0);
-              vec2 uv = coverUv(vUv, uResolution, uImageRes);
+            float caStrength = lensField * (0.0008 + activeEnergy * 0.0044);
+            vec2 caDir = vec2(1.0, 0.14) * caStrength;
 
-              vec2 mouseDrift = (uMouse - 0.5) * vec2(0.011, 0.008);
-              float slowBreath = sin(uTime * 0.42) * 0.003;
-              uv = (uv - 0.5) * (0.985 + slowBreath) + 0.5 - mouseDrift;
+            float r = texture2D(uTex, clamp(refractedUv + caDir, 0.001, 0.999)).r;
+            float g = texture2D(uTex, clamp(refractedUv, 0.001, 0.999)).g;
+            float b = texture2D(uTex, clamp(refractedUv - caDir, 0.001, 0.999)).b;
+            vec3 color = vec3(r, g, b);
 
-              vec2 diff = vUv - uMouse;
-              vec2 diffAspect = vec2(diff.x * aspect, diff.y);
-              float dist = length(diffAspect);
-              float lensField = exp(-dist * dist * 7.2);
+            float beamWave = sin(vUv.x * 3.4 - vUv.y * 2.2 + uTime * 0.36) * 0.5 + 0.5;
+            float leftHaze = (1.0 - smoothstep(0.0, 0.62, vUv.x)) * smoothstep(0.12, 0.88, vUv.y);
+            color += vec3(0.796, 0.702, 0.573) * leftHaze * beamWave * 0.038;
 
-              float activeEnergy = clamp(uVelMag * 2.6, 0.0, 1.0);
-              vec2 barrelPull = -diff * lensField * (0.010 + activeEnergy * 0.036);
-              vec2 liquidWake = -uVelocity * lensField * 0.42;
-              vec2 refractedUv = uv + barrelPull + liquidWake;
+            float ringGlow = smoothstep(0.28, 0.12, dist) * smoothstep(0.0, 0.11, dist) * activeEnergy;
+            color += vec3(0.84, 0.76, 0.65) * ringGlow * 0.055;
 
-              float caStrength = lensField * (0.0008 + activeEnergy * 0.0044);
-              vec2 caDir = vec2(1.0, 0.14) * caStrength;
+            float grain = (hash(gl_FragCoord.xy + fract(uTime * 11.0)) - 0.5) * 0.022;
+            color += grain;
 
-              float r = texture2D(uTex, clamp(refractedUv + caDir, 0.001, 0.999)).r;
-              float g = texture2D(uTex, clamp(refractedUv, 0.001, 0.999)).g;
-              float b = texture2D(uTex, clamp(refractedUv - caDir, 0.001, 0.999)).b;
-              vec3 color = vec3(r, g, b);
+            gl_FragColor = vec4(color, 1.0);
+          }
+        `;
 
-              float beamWave = sin(vUv.x * 3.4 - vUv.y * 2.2 + uTime * 0.36) * 0.5 + 0.5;
-              float leftHaze = (1.0 - smoothstep(0.0, 0.62, vUv.x)) * smoothstep(0.12, 0.88, vUv.y);
-              color += vec3(0.796, 0.702, 0.573) * leftHaze * beamWave * 0.038;
+        const compileShader = (type, source) => {
+          const shader = gl.createShader(type);
+          if (!shader) return null;
+          gl.shaderSource(shader, source);
+          gl.compileShader(shader);
+          if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+            gl.deleteShader(shader);
+            return null;
+          }
+          return shader;
+        };
 
-              float ringGlow = smoothstep(0.28, 0.12, dist) * smoothstep(0.0, 0.11, dist) * activeEnergy;
-              color += vec3(0.84, 0.76, 0.65) * ringGlow * 0.055;
+        const vs = compileShader(gl.VERTEX_SHADER, vertexShaderSource);
+        const fs = compileShader(gl.FRAGMENT_SHADER, fragmentShaderSource);
+        if (!vs || !fs) return;
 
-              float grain = (hash(gl_FragCoord.xy + fract(uTime * 11.0)) - 0.5) * 0.022;
-              color += grain;
+        const program = gl.createProgram();
+        gl.attachShader(program, vs);
+        gl.attachShader(program, fs);
+        gl.linkProgram(program);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+          gl.deleteProgram(program);
+          return;
+        }
+        gl.useProgram(program);
 
-              gl_FragColor = vec4(color, 1.0);
-            }
-          `;
+        gl.disable(gl.DEPTH_TEST);
+        gl.depthMask(false);
 
-          const material = new THREE.ShaderMaterial({
-            uniforms,
-            vertexShader,
-            fragmentShader,
-            depthTest: false,
-            depthWrite: false
-          });
+        const quadBuffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, quadBuffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
 
-          const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
-          scene.add(mesh);
+        const aPosLoc = gl.getAttribLocation(program, "aPos");
+        gl.enableVertexAttribArray(aPosLoc);
+        gl.vertexAttribPointer(aPosLoc, 2, gl.FLOAT, false, 0, 0);
 
-          const targetMouse = new THREE.Vector2(0.5, 0.5);
-          const smoothMouse = new THREE.Vector2(0.5, 0.5);
-          const prevMouse = new THREE.Vector2(0.5, 0.5);
-          const smoothVel = new THREE.Vector2(0, 0);
+        const uTex = gl.getUniformLocation(program, "uTex");
+        const uResolution = gl.getUniformLocation(program, "uResolution");
+        const uImageRes = gl.getUniformLocation(program, "uImageRes");
+        const uMouse = gl.getUniformLocation(program, "uMouse");
+        const uVelocity = gl.getUniformLocation(program, "uVelocity");
+        const uVelMag = gl.getUniformLocation(program, "uVelMag");
+        const uTime = gl.getUniformLocation(program, "uTime");
 
-          window.addEventListener("pointermove", (e) => {
-            const rect = heroEl.getBoundingClientRect();
-            if (rect.height <= 0) return;
-            targetMouse.x = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
-            targetMouse.y = Math.max(0, Math.min(1, 1 - (e.clientY - rect.top) / rect.height));
-          }, { passive: true });
+        const setSize = (w, h) => {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.max(1, Math.round(w * dpr));
+          canvas.height = Math.max(1, Math.round(h * dpr));
+          gl.viewport(0, 0, canvas.width, canvas.height);
+          gl.uniform2f(uResolution, w, h);
+        };
 
-          const onResize = () => {
-            const w = heroEl.clientWidth;
-            const h = heroEl.clientHeight;
-            if (!w || !h) return;
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-            renderer.setSize(w, h, false);
-            uniforms.uResolution.value.set(w, h);
-          };
-          window.addEventListener("resize", onResize, { passive: true });
+        setSize(heroEl.clientWidth || window.innerWidth, heroEl.clientHeight || window.innerHeight);
+        gl.uniform2f(uImageRes, 16, 9);
+        gl.uniform2f(uMouse, 0.5, 0.5);
+        gl.uniform2f(uVelocity, 0, 0);
+        gl.uniform1f(uVelMag, 0);
+        gl.uniform1f(uTime, 0);
+        gl.uniform1i(uTex, 0);
 
-          let isVisible = true;
-          let rafId = null;
-          let textureReady = false;
-          const startMs = performance.now();
+        const targetMouse = { x: 0.5, y: 0.5 };
+        const smoothMouse = { x: 0.5, y: 0.5 };
+        const prevMouse = { x: 0.5, y: 0.5 };
+        const smoothVel = { x: 0, y: 0 };
 
-          const tick = () => {
-            if (!isVisible || !textureReady) {
-              rafId = null;
-              return;
-            }
+        window.addEventListener("pointermove", (e) => {
+          const rect = heroEl.getBoundingClientRect();
+          if (rect.height <= 0) return;
+          targetMouse.x = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+          targetMouse.y = Math.max(0, Math.min(1, 1 - (e.clientY - rect.top) / rect.height));
+        }, { passive: true });
 
-            uniforms.uTime.value = (performance.now() - startMs) * 0.001;
+        const onResize = () => {
+          const w = heroEl.clientWidth;
+          const h = heroEl.clientHeight;
+          if (!w || !h) return;
+          setSize(w, h);
+        };
+        window.addEventListener("resize", onResize, { passive: true });
 
-            smoothMouse.lerp(targetMouse, 0.085);
-            const vx = smoothMouse.x - prevMouse.x;
-            const vy = smoothMouse.y - prevMouse.y;
-            prevMouse.copy(smoothMouse);
+        let isVisible = true;
+        let rafId = null;
+        let textureReady = false;
+        const startMs = performance.now();
 
-            smoothVel.x += (vx - smoothVel.x) * 0.14;
-            smoothVel.y += (vy - smoothVel.y) * 0.14;
+        const drawFrame = () => {
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        };
 
-            uniforms.uMouse.value.copy(smoothMouse);
-            uniforms.uVelocity.value.copy(smoothVel);
-            uniforms.uVelMag.value = Math.min(1.0, smoothVel.length() * 24.0);
+        const tick = () => {
+          if (!isVisible || !textureReady) {
+            rafId = null;
+            return;
+          }
 
-            renderer.render(scene, camera);
-            rafId = requestAnimationFrame(tick);
-          };
+          gl.uniform1f(uTime, (performance.now() - startMs) * 0.001);
 
+          smoothMouse.x += (targetMouse.x - smoothMouse.x) * 0.085;
+          smoothMouse.y += (targetMouse.y - smoothMouse.y) * 0.085;
+          const vx = smoothMouse.x - prevMouse.x;
+          const vy = smoothMouse.y - prevMouse.y;
+          prevMouse.x = smoothMouse.x;
+          prevMouse.y = smoothMouse.y;
+
+          smoothVel.x += (vx - smoothVel.x) * 0.14;
+          smoothVel.y += (vy - smoothVel.y) * 0.14;
+
+          gl.uniform2f(uMouse, smoothMouse.x, smoothMouse.y);
+          gl.uniform2f(uVelocity, smoothVel.x, smoothVel.y);
+          gl.uniform1f(uVelMag, Math.min(1.0, Math.hypot(smoothVel.x, smoothVel.y) * 24.0));
+
+          drawFrame();
+          rafId = requestAnimationFrame(tick);
+        };
+
+        if (window.IntersectionObserver) {
           const observer = new IntersectionObserver(
             (entries) => {
               isVisible = Boolean(entries[0] && entries[0].isIntersecting);
@@ -3625,42 +3688,47 @@
             { threshold: 0.01 }
           );
           observer.observe(heroEl);
-
-          const portraitSrc =
-            (window.V2_PORTFOLIO && window.V2_PORTFOLIO.creator && window.V2_PORTFOLIO.creator.portraits.monolith) ||
-            "../assets/hero-max-kosarev.jpg";
-
-          const loader = new THREE.TextureLoader();
-          loader.load(
-            portraitSrc,
-            (tex) => {
-              tex.minFilter = THREE.LinearFilter;
-              tex.magFilter = THREE.LinearFilter;
-              tex.wrapS = THREE.ClampToEdgeWrapping;
-              tex.wrapT = THREE.ClampToEdgeWrapping;
-              tex.generateMipmaps = false;
-
-              uniforms.uTex.value = tex;
-              if (tex.image && tex.image.width && tex.image.height) {
-                uniforms.uImageRes.value.set(tex.image.width, tex.image.height);
-              }
-              textureReady = true;
-              renderer.render(scene, camera);
-              canvas.classList.add("is-ready");
-              if (isVisible && !rafId) {
-                rafId = requestAnimationFrame(tick);
-              }
-            },
-            undefined,
-            () => {
-              // Keep graceful <img> fallback seamlessly visible
-            }
-          );
         }
+
+        const portraitSrc =
+          (window.V2_PORTFOLIO && window.V2_PORTFOLIO.creator && window.V2_PORTFOLIO.creator.portraits.monolith) ||
+          "../assets/hero-max-kosarev.webp";
+
+        const img = new Image();
+        img.decoding = "async";
+        img.onload = () => {
+          try {
+            const tex = gl.createTexture();
+            gl.activeTexture(gl.TEXTURE0);
+            gl.bindTexture(gl.TEXTURE_2D, tex);
+            gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+
+            if (img.naturalWidth && img.naturalHeight) {
+              gl.uniform2f(uImageRes, img.naturalWidth, img.naturalHeight);
+            }
+            textureReady = true;
+            drawFrame();
+            canvas.classList.add("is-ready");
+            if (isVisible && !rafId) {
+              rafId = requestAnimationFrame(tick);
+            }
+          } catch (_) {
+            // Keep graceful <img> fallback seamlessly visible
+          }
+        };
+        img.onerror = () => {
+          // Keep graceful <img> fallback seamlessly visible
+        };
+        img.src = portraitSrc;
       } catch (_) {
         // Fallback <img> stays cleanly visible if WebGL is unsupported
       }
-    }
+    })();
   </script>
 </body>
 </html>
