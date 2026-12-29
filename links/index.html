@@ -1,1 +1,1139 @@
-<!-- init -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0C0E">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Максим Косарев — Ссылки и контакты | Max Kosarev</title>
+  <meta name="description" content="Максим Косарев (Max Kosarev) — режиссёр-постановщик, шоурил, портфолио, Instagram и быстрый контакт в Telegram @makskosarev.">
+  <link rel="canonical" href="https://maxkosarev.com/links/">
+  <link rel="alternate" hreflang="ru" href="https://maxkosarev.com/links/">
+  <link rel="alternate" hreflang="en" href="https://maxkosarev.com/links/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://maxkosarev.com/links/">
+
+  <meta property="og:site_name" content="Max Kosarev">
+  <meta property="og:title" content="Максим Косарев — Max Kosarev | Links">
+  <meta property="og:description" content="Showreel 25/26, portfolio, Instagram @maks.kosarev, Telegram @makskosarev and direct email hi@maxkosarev.com.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://maxkosarev.com/links/">
+  <meta property="og:image" content="https://maxkosarev.com/assets/hero-max-kosarev.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1282">
+  <meta property="og:image:alt" content="Max Kosarev — Director of Photography and commercial filmmaker">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Max Kosarev — Links">
+  <meta name="twitter:description" content="Showreel 25/26, portfolio, formats, Instagram and direct booking via Telegram @makskosarev.">
+  <meta name="twitter:image" content="https://maxkosarev.com/assets/hero-max-kosarev.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0B0C0E;
+      --surface: #131519;
+      --surface-soft: rgba(19, 21, 25, 0.72);
+      --surface-elev: #191C22;
+      --ink: #F0EDE7;
+      --ink-soft: rgba(240, 237, 231, 0.76);
+      --muted: #9699A0;
+      --accent: #CBB392;
+      --accent-hover: #D9C4A7;
+      --accent-soft: rgba(203, 179, 146, 0.16);
+      --hairline: rgba(240, 237, 231, 0.10);
+      --hairline-strong: rgba(240, 237, 231, 0.22);
+
+      --font-display: "Forum", Georgia, serif;
+      --font-sans: "Golos Text", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+      --ease-cinema: cubic-bezier(0.16, 1, 0.3, 1);
+      --r-card: 18px;
+      --r-frame: 30px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      scrollbar-color: rgba(240, 237, 231, 0.18) var(--bg);
+      scrollbar-width: thin;
+    }
+
+    body {
+      min-height: 100svh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 72% 48% at 50% 0%, rgba(203, 179, 146, 0.085) 0%, rgba(11, 12, 14, 0) 68%),
+        radial-gradient(ellipse 56% 40% at 82% 96%, rgba(203, 179, 146, 0.045) 0%, rgba(11, 12, 14, 0) 70%);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      overflow-x: clip;
+      line-height: 1.45;
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      text-underline-offset: 3px;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 1.5px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* 9:16 Phone-frame canvas (desktop) / edge-to-edge (mobile) */
+    .bio-shell {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      min-height: min(820px, calc(100svh - 56px));
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 20px 18px 22px;
+      border-radius: var(--r-frame);
+      background: rgba(13, 15, 18, 0.88);
+      border: 1px solid var(--hairline);
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.58), 0 8px 24px rgba(0, 0, 0, 0.34);
+      animation: shellRise 0.72s var(--ease-cinema) both;
+    }
+
+    @keyframes shellRise {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.988);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* 1. Top utility bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 40px;
+    }
+
+    .brand-link {
+      font-family: var(--font-display);
+      font-size: 22px;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      color: var(--ink);
+      padding: 8px 4px;
+      transition: color 0.24s var(--ease-cinema);
+    }
+
+    .brand-link:hover {
+      color: var(--accent);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .topbar-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+    }
+
+    .lang-btn {
+      min-width: 30px;
+      height: 28px;
+      padding: 0 8px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      transition: background 0.2s var(--ease-cinema), color 0.2s var(--ease-cinema);
+    }
+
+    .lang-btn:hover {
+      color: var(--ink);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      color: var(--ink-soft);
+      transition: border-color 0.22s var(--ease-cinema), color 0.22s var(--ease-cinema), background 0.22s var(--ease-cinema);
+    }
+
+    .icon-btn:hover {
+      border-color: var(--hairline-strong);
+      background: var(--surface-elev);
+      color: var(--ink);
+    }
+
+    /* 2. Profile hero */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 12px 6px 6px;
+    }
+
+    .avatar-ring {
+      position: relative;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      padding: 3px;
+      border: 1.5px solid rgba(203, 179, 146, 0.56);
+      background: var(--bg);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      margin-bottom: 14px;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      background: var(--surface);
+    }
+
+    .profile-name {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2rem, 7vw, 2.35rem);
+      line-height: 1.02;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .profile-role {
+      margin-top: 8px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      max-width: 34ch;
+    }
+
+    /* 3. Primary Full-Width Telegram CTA */
+    .primary-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 58px;
+      padding: 11px 18px 11px 20px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 14.5px;
+      letter-spacing: -0.005em;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.34);
+      transition: background 0.25s var(--ease-cinema), transform 0.25s var(--ease-cinema), box-shadow 0.25s var(--ease-cinema);
+    }
+
+    .primary-cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+    }
+
+    .primary-cta:active {
+      transform: translateY(0);
+    }
+
+    .primary-cta-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .primary-cta-copy {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      gap: 1px;
+    }
+
+    .primary-cta-label {
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .primary-cta-handle {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      line-height: 1.2;
+      opacity: 0.72;
+      white-space: nowrap;
+    }
+
+    .cta-arrow {
+      flex-shrink: 0;
+      transition: transform 0.24s var(--ease-cinema);
+    }
+
+    .primary-cta:hover .cta-arrow {
+      transform: translateX(3px);
+    }
+
+    /* 4. Featured Cinema Bento Showreel Card */
+    .reel-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      aspect-ratio: 2.12 / 1;
+      min-height: 162px;
+      padding: 14px 16px;
+      border-radius: var(--r-card);
+      overflow: hidden;
+      border: 1px solid var(--hairline-strong);
+      background: var(--surface);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+      transition: border-color 0.28s var(--ease-cinema), transform 0.28s var(--ease-cinema);
+    }
+
+    .reel-card:hover {
+      border-color: rgba(203, 179, 146, 0.56);
+      transform: translateY(-1px);
+    }
+
+    .reel-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      transition: transform 0.65s var(--ease-cinema);
+    }
+
+    .reel-card:hover .reel-bg {
+      transform: scale(1.045);
+    }
+
+    .reel-scrim {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(11, 12, 14, 0.48) 0%, rgba(11, 12, 14, 0.08) 42%, rgba(11, 12, 14, 0.86) 100%);
+    }
+
+    .reel-top,
+    .reel-bottom {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .reel-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(11, 12, 14, 0.68);
+      border: 1px solid rgba(240, 237, 231, 0.16);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+    }
+
+    .reel-play {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(11, 12, 14, 0.56);
+      border: 1px solid rgba(240, 237, 231, 0.34);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: var(--ink);
+      transition: background 0.25s var(--ease-cinema), border-color 0.25s var(--ease-cinema), transform 0.25s var(--ease-cinema);
+    }
+
+    .reel-card:hover .reel-play {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg);
+      transform: scale(1.06);
+    }
+
+    .reel-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .reel-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+
+    /* 5. 2x2 Bento Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .bento-tile {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 118px;
+      padding: 15px 14px 14px;
+      border-radius: var(--r-card);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      text-align: left;
+      width: 100%;
+      transition: background 0.24s var(--ease-cinema), border-color 0.24s var(--ease-cinema), transform 0.24s var(--ease-cinema);
+    }
+
+    .bento-tile:hover {
+      background: var(--surface-elev);
+      border-color: rgba(203, 179, 146, 0.38);
+      transform: translateY(-1px);
+    }
+
+    .bento-tile:active {
+      transform: translateY(0);
+    }
+
+    .bento-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .bento-icon-wrap {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(240, 237, 231, 0.045);
+      border: 1px solid var(--hairline);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .bento-corner {
+      color: var(--muted);
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.22s var(--ease-cinema), background 0.22s var(--ease-cinema), transform 0.22s var(--ease-cinema);
+    }
+
+    .bento-tile:hover .bento-corner {
+      color: var(--ink);
+    }
+
+    .bento-corner-link {
+      position: relative;
+      z-index: 3;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      background: rgba(240, 237, 231, 0.03);
+      border: 1px solid var(--hairline);
+      transition: color 0.2s var(--ease-cinema), border-color 0.2s var(--ease-cinema), background 0.2s var(--ease-cinema);
+    }
+
+    .bento-corner-link:hover {
+      color: var(--accent);
+      border-color: rgba(203, 179, 146, 0.45);
+      background: var(--accent-soft);
+    }
+
+    .bento-copy {
+      margin-top: 14px;
+      min-width: 0;
+    }
+
+    .bento-title {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .bento-sub {
+      display: block;
+      margin-top: 4px;
+      font-size: 11.5px;
+      letter-spacing: -0.01em;
+      color: var(--muted);
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Email tile uses a clean overlay button + separate mailto button */
+    .bento-tile--email {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .email-copy-trigger {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      min-height: 118px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 15px 14px 14px;
+      text-align: left;
+    }
+
+    .email-mailto-anchor {
+      position: absolute;
+      top: 14px;
+      right: 12px;
+      z-index: 3;
+    }
+
+    /* Extra socials container (renders only when populated) */
+    .extra-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .extra-grid[hidden] {
+      display: none;
+    }
+
+    /* 6. Compact 2-pill Action Strip */
+    .action-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .strip-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--hairline-strong);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+      transition: background 0.24s var(--ease-cinema), border-color 0.24s var(--ease-cinema), color 0.24s var(--ease-cinema), transform 0.24s var(--ease-cinema);
+    }
+
+    .strip-pill:hover {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--bg);
+      transform: translateY(-1px);
+    }
+
+    /* 8. Minimal footer */
+    .bio-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid var(--hairline);
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .footer-domain {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+
+    .footer-domain:hover {
+      color: var(--accent);
+    }
+
+    /* Toast feedback */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(20px, env(safe-area-inset-bottom, 20px));
+      transform: translate(-50%, 16px);
+      z-index: 90;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      white-space: nowrap;
+      max-width: calc(100vw - 32px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: opacity 0.26s var(--ease-cinema), transform 0.26s var(--ease-cinema);
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Mobile edge-to-edge */
+    @media (max-width: 480px) {
+      body {
+        padding: 0;
+        justify-content: flex-start;
+      }
+
+      .bio-shell {
+        max-width: 100%;
+        min-height: 100svh;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+        padding: max(14px, env(safe-area-inset-top, 14px)) 16px max(22px, env(safe-area-inset-bottom, 22px));
+        background: transparent;
+      }
+    }
+
+    @media (max-width: 350px) {
+      .status-pill {
+        display: none;
+      }
+      .bento-title {
+        font-size: 13.5px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="bio-shell" aria-label="Max Kosarev links">
+    <!-- 1. Top utility bar -->
+    <header class="topbar">
+      <a href="../" class="brand-link" id="brandLink" aria-label="Max Kosarev portfolio">MK</a>
+
+      <span class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-i18n="location">Москва · EU · US</span>
+      </span>
+
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" id="langRu" aria-pressed="true">RU</button>
+          <button type="button" class="lang-btn" id="langEn" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="shareBtn" aria-label="Share links">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/>
+            <polyline points="16 6 12 2 8 6"/>
+            <line x1="12" y1="2" x2="12" y2="15"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. Profile Hero -->
+    <section class="profile" aria-label="Profile">
+      <div class="avatar-ring">
+        <img class="avatar-img" src="../assets/hero-max-kosarev.webp" alt="Максим Косарев — Max Kosarev" width="200" height="200">
+      </div>
+      <h1 class="profile-name" data-i18n="name">Максим Косарев</h1>
+      <p class="profile-role" data-i18n="role">Режиссёр-постановщик · AI-гибрид · 40+ проектов</p>
+    </section>
+
+    <!-- 3. Primary Full-Width CTA Pill -->
+    <a class="primary-cta" href="https://t.me/makskosarev" target="_blank" rel="noopener noreferrer">
+      <span class="primary-cta-left">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m22 2-7 20-4-9-9-4Z"/>
+          <path d="M22 2 11 13"/>
+        </svg>
+        <span class="primary-cta-copy">
+          <span class="primary-cta-label" data-i18n="tgCta">Написать в Telegram</span>
+          <span class="primary-cta-handle">@makskosarev</span>
+        </span>
+      </span>
+      <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14"/>
+        <path d="m12 5 7 7-7 7"/>
+      </svg>
+    </a>
+
+    <!-- 4. Featured Cinema Bento Showreel Card -->
+    <a class="reel-card" id="reelLink" href="../#showreel">
+      <img class="reel-bg" src="../assets/hero-showreel.webp" alt="Showreel 2025/2026 preview frame" width="800" height="380">
+      <span class="reel-scrim" aria-hidden="true"></span>
+      <div class="reel-top">
+        <span class="reel-badge">SHOWREEL 25/26 · 01:14</span>
+        <span class="reel-play" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5.5v13l11-6.5-11-6.5z"/>
+          </svg>
+        </span>
+      </div>
+      <div class="reel-bottom">
+        <span class="reel-title" data-i18n="reelTitle">Смотреть шоурил</span>
+        <span class="reel-meta">2.39:1 · 24 FPS</span>
+      </div>
+    </a>
+
+    <!-- 5. 2x2 Instagram-style Bento Grid -->
+    <section class="bento-grid" aria-label="Primary links">
+      <a class="bento-tile" href="https://instagram.com/maks.kosarev" target="_blank" rel="noopener noreferrer">
+        <div class="bento-head">
+          <span class="bento-icon-wrap" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
+              <circle cx="12" cy="12" r="4.2"/>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="bento-corner" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17 17 7"/>
+              <path d="M8 7h9v9"/>
+            </svg>
+          </span>
+        </div>
+        <div class="bento-copy">
+          <span class="bento-title">Instagram</span>
+          <span class="bento-sub mono">@maks.kosarev</span>
+        </div>
+      </a>
+
+      <a class="bento-tile" id="siteTile" href="../">
+        <div class="bento-head">
+          <span class="bento-icon-wrap" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M2.5 12h19"/>
+              <path d="M12 2.5a14.5 14.5 0 0 1 3.8 9.5 14.5 14.5 0 0 1-3.8 9.5 14.5 14.5 0 0 1-3.8-9.5 14.5 14.5 0 0 1 3.8-9.5z"/>
+            </svg>
+          </span>
+          <span class="bento-corner" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17 17 7"/>
+              <path d="M8 7h9v9"/>
+            </svg>
+          </span>
+        </div>
+        <div class="bento-copy">
+          <span class="bento-title" data-i18n="siteTitle">Портфолио</span>
+          <span class="bento-sub mono" data-i18n="siteSub">maxkosarev.com</span>
+        </div>
+      </a>
+
+      <div class="bento-tile bento-tile--email">
+        <button type="button" class="email-copy-trigger" id="copyEmailBtn" aria-label="Copy email hi@maxkosarev.com">
+          <span class="bento-head">
+            <span class="bento-icon-wrap" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+            </span>
+          </span>
+          <span class="bento-copy">
+            <span class="bento-title" data-i18n="emailTitle">Email</span>
+            <span class="bento-sub mono">hi@maxkosarev.com</span>
+          </span>
+        </button>
+        <a class="bento-corner-link email-mailto-anchor" href="mailto:hi@maxkosarev.com" aria-label="Open mail client for hi@maxkosarev.com">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/>
+            <path d="M8 7h9v9"/>
+          </svg>
+        </a>
+      </div>
+
+      <a class="bento-tile" id="formatsTile" href="../#faq">
+        <div class="bento-head">
+          <span class="bento-icon-wrap" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="4" width="19" height="16" rx="2.5"/>
+              <path d="M7 4v16"/>
+              <path d="M17 4v16"/>
+              <path d="M2.5 9.5h4.5"/>
+              <path d="M2.5 14.5h4.5"/>
+              <path d="M17 9.5h4.5"/>
+              <path d="M17 14.5h4.5"/>
+            </svg>
+          </span>
+          <span class="bento-corner" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17 17 7"/>
+              <path d="M8 7h9v9"/>
+            </svg>
+          </span>
+        </div>
+        <div class="bento-copy">
+          <span class="bento-title" data-i18n="formatsTitle">Форматы</span>
+          <span class="bento-sub" data-i18n="formatsSub">Пилот · Фильм · Поток</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- 7. Future-ready extra socials (auto-hidden while URLs are empty) -->
+    <section class="extra-grid" id="extraSocialsGrid" aria-label="More profiles" hidden></section>
+
+    <!-- 6. Compact Action Strip -->
+    <nav class="action-strip" aria-label="Quick navigation">
+      <a class="strip-pill" id="worksPill" href="../#works">
+        <span data-i18n="worksPill">Избранные работы</span>
+      </a>
+      <a class="strip-pill" id="contactPill" href="../#contact">
+        <span data-i18n="contactPill">Бриф и контакты</span>
+      </a>
+    </nav>
+
+    <!-- 8. Minimal footer -->
+    <footer class="bio-footer">
+      <span>© 2026 Max Kosarev</span>
+      <a class="footer-domain" id="footerDomain" href="../">maxkosarev.com/links</a>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const EMAIL = "hi@maxkosarev.com";
+      const SHARE_URL = "https://maxkosarev.com/links/";
+
+      // Future-ready optional profiles: fill in a real URL to auto-render matching bento tiles.
+      const EXTRA_SOCIALS = [
+        { id: "linkedin", title: "LinkedIn", sub: "Profile", url: "", icon: "linkedin" },
+        { id: "youtube", title: "YouTube", sub: "Films", url: "", icon: "youtube" },
+        { id: "vimeo", title: "Vimeo", sub: "Showreel", url: "", icon: "vimeo" },
+        { id: "behance", title: "Behance", sub: "Cases", url: "", icon: "behance" }
+      ];
+
+      const EXTRA_ICONS = {
+        linkedin: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg>',
+        youtube: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>',
+        vimeo: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5c2-1 3.5-2.2 5-2 1.8.2 2 3.2 2.5 5.8.6 2.8 1.2 4.7 2.2 4.7 1.2 0 3.3-3.1 4.2-5.4.6-1.5.2-2.6-1.1-2.6-.5 0-1.1.2-1.6.4.8-2.6 2.7-4.4 4.8-4.2 1.8.2 2.5 1.8 2 4.2-.8 4-5.7 10.6-9.1 10.6-2.4 0-3.4-2.8-4.2-6.5-.5-2.2-1-4.8-1.9-5-.4-.1-1 .3-1.8.9z"/></svg>',
+        behance: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h5a2.5 2.5 0 0 1 0 5H3z"/><path d="M3 12h5.5a2.5 2.5 0 0 1 0 5H3z"/><path d="M14.5 7.5h5"/><path d="M14 14h7a3.5 3.5 0 1 0-.9 2.4"/></svg>'
+      };
+
+      const ARROW_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>';
+
+      const i18n = {
+        ru: {
+          location: "Москва · EU · US",
+          name: "Максим Косарев",
+          role: "Режиссёр-постановщик · AI-гибрид · 40+ проектов",
+          tgCta: "Написать в Telegram",
+          reelTitle: "Смотреть шоурил",
+          siteTitle: "Портфолио",
+          siteSub: "maxkosarev.com",
+          emailTitle: "Email",
+          formatsTitle: "Форматы",
+          formatsSub: "Пилот · Фильм · Поток",
+          worksPill: "Избранные работы",
+          contactPill: "Бриф и контакты",
+          copiedEmail: "Скопировано: hi@maxkosarev.com",
+          copiedLink: "Ссылка скопирована",
+          shareTitle: "Максим Косарев — Ссылки",
+          homeHref: "../",
+          reelHref: "../#showreel",
+          faqHref: "../#faq",
+          worksHref: "../#works",
+          contactHref: "../#contact",
+          ariaShare: "Поделиться ссылкой",
+          ariaCopyEmail: "Скопировать email hi@maxkosarev.com"
+        },
+        en: {
+          location: "Moscow · EU · US",
+          name: "Max Kosarev",
+          role: "Commercial Filmmaker · AI-Hybrid Post · 40+ Projects",
+          tgCta: "Message on Telegram",
+          reelTitle: "Watch Showreel",
+          siteTitle: "Website",
+          siteSub: "maxkosarev.com/en",
+          emailTitle: "Email",
+          formatsTitle: "Formats",
+          formatsSub: "Pilot · Film · Retainer",
+          worksPill: "Selected Works",
+          contactPill: "Book a Project",
+          copiedEmail: "Copied: hi@maxkosarev.com",
+          copiedLink: "Link copied",
+          shareTitle: "Max Kosarev — Links",
+          homeHref: "../en/",
+          reelHref: "../en/#showreel",
+          faqHref: "../en/#faq",
+          worksHref: "../en/#works",
+          contactHref: "../en/#contact",
+          ariaShare: "Share links page",
+          ariaCopyEmail: "Copy email hi@maxkosarev.com"
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get("lang");
+      const savedLang = (() => {
+        try { return localStorage.getItem("mk_links_lang"); } catch (e) { return null; }
+      })();
+      let lang = (urlLang === "en" || urlLang === "ru")
+        ? urlLang
+        : (savedLang === "en" ? "en" : "ru");
+
+      const langRuBtn = document.getElementById("langRu");
+      const langEnBtn = document.getElementById("langEn");
+      const shareBtn = document.getElementById("shareBtn");
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("is-visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove("is-visible");
+        }, 2200);
+      }
+
+      async function copyText(text, successMsg) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          showToast(successMsg);
+        } catch (e) {
+          showToast(text);
+        }
+      }
+
+      function applyLang(nextLang) {
+        lang = nextLang === "en" ? "en" : "ru";
+        try { localStorage.setItem("mk_links_lang", lang); } catch (e) {}
+        document.documentElement.lang = lang;
+        const dict = i18n[lang];
+
+        langRuBtn.setAttribute("aria-pressed", String(lang === "ru"));
+        langEnBtn.setAttribute("aria-pressed", String(lang === "en"));
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.dataset.i18n;
+          if (Object.prototype.hasOwnProperty.call(dict, key)) {
+            el.textContent = dict[key];
+          }
+        });
+
+        document.getElementById("brandLink").setAttribute("href", dict.homeHref);
+        document.getElementById("siteTile").setAttribute("href", dict.homeHref);
+        document.getElementById("reelLink").setAttribute("href", dict.reelHref);
+        document.getElementById("formatsTile").setAttribute("href", dict.faqHref);
+        document.getElementById("worksPill").setAttribute("href", dict.worksHref);
+        document.getElementById("contactPill").setAttribute("href", dict.contactHref);
+        document.getElementById("footerDomain").setAttribute("href", dict.homeHref);
+        shareBtn.setAttribute("aria-label", dict.ariaShare);
+        copyEmailBtn.setAttribute("aria-label", dict.ariaCopyEmail);
+      }
+
+      function renderExtraSocials() {
+        const active = EXTRA_SOCIALS.filter((item) => item && item.url && item.url.trim().startsWith("https://"));
+        const grid = document.getElementById("extraSocialsGrid");
+        if (!active.length) {
+          grid.hidden = true;
+          grid.innerHTML = "";
+          return;
+        }
+        grid.innerHTML = active.map((item) => `
+          <a class="bento-tile" href="${item.url.trim()}" target="_blank" rel="noopener noreferrer">
+            <div class="bento-head">
+              <span class="bento-icon-wrap" aria-hidden="true">${EXTRA_ICONS[item.icon] || ""}</span>
+              <span class="bento-corner" aria-hidden="true">${ARROW_SVG}</span>
+            </div>
+            <div class="bento-copy">
+              <span class="bento-title">${item.title}</span>
+              <span class="bento-sub">${item.sub}</span>
+            </div>
+          </a>
+        `).join("");
+        grid.hidden = false;
+      }
+
+      langRuBtn.addEventListener("click", () => applyLang("ru"));
+      langEnBtn.addEventListener("click", () => applyLang("en"));
+
+      copyEmailBtn.addEventListener("click", () => {
+        copyText(EMAIL, i18n[lang].copiedEmail);
+      });
+
+      shareBtn.addEventListener("click", async () => {
+        const dict = i18n[lang];
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: dict.shareTitle, url: SHARE_URL });
+            return;
+          } catch (e) {
+            if (e && e.name === "AbortError") return;
+          }
+        }
+        copyText(SHARE_URL, dict.copiedLink);
+      });
+
+      renderExtraSocials();
+      applyLang(lang);
+    })();
+  </script>
+</body>
+</html>
