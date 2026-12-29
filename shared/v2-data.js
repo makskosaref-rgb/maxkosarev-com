@@ -195,6 +195,30 @@ window.V2_PORTFOLIO = {
     ]
   },
 
+  formats: [
+    {
+      id: "pilot-72h",
+      title: "Быстрый тест-тизер / пилот (72 часа)",
+      priceRub: "65 000–120 000 ₽",
+      priceUsd: "$750 (агентства, 15–20 сек) / $1,500 (SaaS и бренды, 30–40 сек + 2 хука)",
+      turnaround: "3–5 дней"
+    },
+    {
+      id: "hero-film",
+      title: "Главный продуктовый фильм и съёмка в Москве под ключ",
+      priceRub: "140 000–250 000 ₽ (отдельная съёмочная смена от 65 000 ₽)",
+      priceUsd: "$2,500–$4,500",
+      turnaround: "7–14 дней"
+    },
+    {
+      id: "retainer-engine",
+      title: "Постоянный видео-конвейер (ретейнер)",
+      priceRub: "160 000–280 000 ₽ / мес",
+      priceUsd: "$2,000–$3,500 / мес",
+      turnaround: "цикл 30 дней"
+    }
+  ],
+
   contacts: {
     telegramHandle: "@makskosarev",
     telegramUrl: "https://t.me/makskosarev",
